@@ -13,7 +13,7 @@ const OWNER_NUMBER = "919476448573";
 const PREFIX = ".";
 
 // Telegram pairing/control bot
-const BOT_TOKEN_TELEGRAM = "8608962085:AAGi_Yi8pW1W---jUu9mcUTGFIKmCUqTlVc";
+const BOT_TOKEN_TELEGRAM = "9170986591:AAHmadGtU0LNFqhAs-YbiWTI7k21yfSclao";
 const TG_ADMIN_IDS = ["6710104439","6710104439"];
 const TG_CHANNEL_ID = "@devilmdbot_123";
 const TG_CHANNEL_LINK = "https://t.me/devilmdbot_123";
